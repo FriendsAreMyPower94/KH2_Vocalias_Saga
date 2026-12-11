@@ -1,5 +1,5 @@
 title: Kingdom Hearts II Vocalia's Saga
-version: 0.2.0
+version: 0.3.0
 originalAuthor: Vocalia Studios - FriendsAreMyPower94
 description: Mod di doppiaggio e adattamento in italiano per Kingdom Hearts II Final Mix realizzata da Vocalia Studios.
 logo: icon.png
@@ -3150,6 +3150,10 @@ assets:
   method: copy 
   source: 
   - name: voice/us/event/tt70806pz.win32.scd
+- name: voice/us/event/tt90103pz.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/tt90103pz.win32.scd
 # URLA
 - name: voice/us/event/tt41109Aga.win32.scd 
   method: copy 
@@ -4497,6 +4501,10 @@ assets:
   method: copy 
   source: 
   - name: voice/us/event/tt71008hi.win32.scd 
+- name: voice/us/event/tt90101hi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/tt90101hi.win32.scd 
 # STRUGGLE (ORGANIZZATORE)
 - name: voice/us/event/tt40303og.win32.scd 
   method: copy 
@@ -6336,6 +6344,39 @@ assets:
   source: 
   - name: voice/us/event/eh13631na.win32.scd 
 ### LA FORTEZZA OSCURA ###
+# MALEFICA
+- name: voice/us/event/hb80101ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/hb80101ma.win32.scd 
+- name: voice/us/event/hb80102pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/hb80102pe.win32.scd 
+- name: voice/us/event/hb80103ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/hb80103ma.win32.scd 
+- name: voice/us/event/hb80104ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/hb80104ma.win32.scd 
+- name: voice/us/event/hb80105pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/hb80105pe.win32.scd 
+- name: voice/us/event/hb80106ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/hb80106ma.win32.scd 
+- name: voice/us/event/hb80108ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/hb80108ma.win32.scd 
+- name: voice/us/event/hb80109ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/hb80109ma.win32.scd 
 # PIPPO
 - name: voice/us/event/hb10202go.win32.scd 
   method: copy 
@@ -6401,6 +6442,14 @@ assets:
   method: copy 
   source: 
   - name: voice/us/event/hb90604go.win32.scd 
+- name: voice/us/event/hb80203go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/hb80203go.win32.scd 
+- name: voice/us/event/hb80210go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/hb80210go.win32.scd 
 # CID
 - name: voice/us/event/hb10603sd.win32.scd 
   method: copy 
@@ -6579,6 +6628,14 @@ assets:
   method: copy 
   source: 
   - name: voice/us/event/hb10844sr.win32.scd 
+- name: voice/us/event/hb80201sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/hb80201sr.win32.scd
+- name: voice/us/event/hb80207sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/hb80207sr.win32.scd
 - name: voice/us/event/hb90101sr.win32.scd 
   method: copy 
   source: 
@@ -6708,7 +6765,23 @@ assets:
   method: copy 
   source: 
   - name: voice/us/event/hb90603do.win32.scd 
-# AEIRTH
+- name: voice/us/event/hb80202do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/hb80202do.win32.scd 
+- name: voice/us/event/hb80208Ado.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/hb80208Ado.win32.scd 
+- name: voice/us/event/hb80208do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/hb80208do.win32.scd 
+- name: voice/us/event/hb80213do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/hb80213do.win32.scd 
+# AERITH
 - name: voice/us/event/hb10602ea.win32.scd 
   method: copy 
   source: 
@@ -9920,6 +9993,423 @@ assets:
   source: 
   - name: voice/us/event/mu11507Bri.win32.scd 
 ### AGRABAH ###
+# PIPPO
+- name: voice/us/event/al10103go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al10103go.win32.scd 
+- name: voice/us/event/al10105go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al10105go.win32.scd 
+- name: voice/us/event/al10109Ago.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al10109Ago.win32.scd 
+- name: voice/us/event/al10109Bgo.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al10109Bgo.win32.scd 
+- name: voice/us/event/al10119go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al10119go.win32.scd 
+- name: voice/us/event/al10121go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al10121go.win32.scd 
+- name: voice/us/event/al10410go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al10410go.win32.scd 
+- name: voice/us/event/al10423go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al10423go.win32.scd 
+- name: voice/us/event/al10425go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al10425go.win32.scd 
+- name: voice/us/event/al11003go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al11003go.win32.scd 
+- name: voice/us/event/al11413go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al11413go.win32.scd 
+- name: voice/us/event/al11414Bgo.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al11414Bgo.win32.scd 
+- name: voice/us/event/al11703Cgo.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al11703Cgo.win32.scd 
+- name: voice/us/event/al11706go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al11706go.win32.scd 
+- name: voice/us/event/al11710Cgo.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al11710Cgo.win32.scd 
+# ALADDIN
+- name: voice/us/event/al10502ad.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al10502ad.win32.scd 
+- name: voice/us/event/al10602ad.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al10602ad.win32.scd 
+- name: voice/us/event/al10603ad.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al10603ad.win32.scd 
+- name: voice/us/event/al10604ad.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al10604ad.win32.scd 
+- name: voice/us/event/al10606ad.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al10606ad.win32.scd 
+- name: voice/us/event/al10607ad.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al10607ad.win32.scd 
+- name: voice/us/event/al10609ad.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al10609ad.win32.scd 
+- name: voice/us/event/al10610ad.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al10610ad.win32.scd 
+- name: voice/us/event/al10611ad.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al10611ad.win32.scd 
+- name: voice/us/event/al11004ad.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al11004ad.win32.scd 
+- name: voice/us/event/al11005ad.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al11005ad.win32.scd 
+- name: voice/us/event/al11008ad.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al11008ad.win32.scd 
+- name: voice/us/event/al11009ad_1.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al11009ad_1.win32.scd 
+- name: voice/us/event/al11011ad.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al11011ad.win32.scd 
+- name: voice/us/event/al11201ad_1.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al11201ad_1.win32.scd 
+- name: voice/us/event/al11411ad.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al11411ad.win32.scd 
+- name: voice/us/event/al11422ad.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al11422ad.win32.scd 
+- name: voice/us/event/al11428ad.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al11428ad.win32.scd 
+- name: voice/us/event/al11701ad.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al11701ad.win32.scd 
+- name: voice/us/event/al11702ad.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al11702ad.win32.scd 
+- name: voice/us/event/al11704ad.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al11704ad.win32.scd 
+- name: voice/us/event/al11710Dad.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al11710Dad.win32.scd 
+- name: voice/us/event/al11711ad.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/al11711ad.win32.scd 
+# SORA
+- name: voice/us/event/al10104sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10104sr.win32.scd
+- name: voice/us/event/al10107sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10107sr.win32.scd
+- name: voice/us/event/al10113sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10113sr.win32.scd
+- name: voice/us/event/al10117sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10117sr.win32.scd
+- name: voice/us/event/al10201sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10201sr.win32.scd
+- name: voice/us/event/al10202sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10202sr.win32.scd
+- name: voice/us/event/al10401sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10401sr.win32.scd
+- name: voice/us/event/al10406sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10406sr.win32.scd
+- name: voice/us/event/al10407sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10407sr.win32.scd
+- name: voice/us/event/al10408sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10408sr.win32.scd
+- name: voice/us/event/al10415sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10415sr.win32.scd
+- name: voice/us/event/al10421sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10421sr.win32.scd
+- name: voice/us/event/al10422Asr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10422Asr.win32.scd
+- name: voice/us/event/al10422sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10422sr.win32.scd
+- name: voice/us/event/al10426sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10426sr.win32.scd
+- name: voice/us/event/al10608sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10608sr.win32.scd
+- name: voice/us/event/al10612sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10612sr.win32.scd
+- name: voice/us/event/al11001sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11001sr.win32.scd
+- name: voice/us/event/al11007sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11007sr.win32.scd
+- name: voice/us/event/al11101sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11101sr.win32.scd
+- name: voice/us/event/al11102sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11102sr.win32.scd
+- name: voice/us/event/al11410sr_1.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11410sr_1.win32.scd
+- name: voice/us/event/al11703Asr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11703Asr.win32.scd
+- name: voice/us/event/al11710Asr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11710Asr.win32.scd
+- name: voice/us/event/al11712sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11712sr.win32.scd
+- name: voice/us/event/al11714sr.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11714sr.win32.scd
+# JASMINE
+- name: voice/us/event/al10402Ajs.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10402Ajs.win32.scd
+- name: voice/us/event/al10402js.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10402js.win32.scd
+- name: voice/us/event/al10404Ajs.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10404Ajs.win32.scd
+- name: voice/us/event/al10404js.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10404js.win32.scd
+- name: voice/us/event/al10405js.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10405js.win32.scd
+- name: voice/us/event/al10409js.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10409js.win32.scd
+- name: voice/us/event/al10411js.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10411js.win32.scd
+- name: voice/us/event/al10413js.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10413js.win32.scd
+- name: voice/us/event/al10414js.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10414js.win32.scd
+- name: voice/us/event/al10416js.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10416js.win32.scd
+- name: voice/us/event/al10417js.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10417js.win32.scd
+- name: voice/us/event/al10419Ajs.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10419Ajs.win32.scd
+- name: voice/us/event/al10420js_1.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10420js_1.win32.scd
+- name: voice/us/event/al10420js_2.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10420js_2.win32.scd
+- name: voice/us/event/al11710Ejs.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11710Ejs.win32.scd
+- name: voice/us/event/al11713js.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11713js.win32.scd
+- name: voice/us/event/al20701js.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al20701js.win32.scd
+- name: voice/us/event/al20707Ajs.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al20707Ajs.win32.scd
+# PAPERINO
+- name: voice/us/event/al10102do.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10102do.win32.scd
+- name: voice/us/event/al10106do.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10106do.win32.scd
+- name: voice/us/event/al10108do.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10108do.win32.scd
+- name: voice/us/event/al10111do.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10111do.win32.scd
+- name: voice/us/event/al10115do.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10115do.win32.scd
+- name: voice/us/event/al10118do.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10118do.win32.scd
+- name: voice/us/event/al10403do.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10403do.win32.scd
+- name: voice/us/event/al10412do.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al10412do.win32.scd
+- name: voice/us/event/al11002do.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11002do.win32.scd
+- name: voice/us/event/al11006do.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11006do.win32.scd
+- name: voice/us/event/al11010do.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11010do.win32.scd
+- name: voice/us/event/al11012Ado.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11012Ado.win32.scd
+- name: voice/us/event/al11012do.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11012do.win32.scd
+- name: voice/us/event/al11412do.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11412do.win32.scd
+- name: voice/us/event/al11414Ado.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11414Ado.win32.scd
+- name: voice/us/event/al11703Bdo.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11703Bdo.win32.scd
+- name: voice/us/event/al11705do.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11705do.win32.scd
+- name: voice/us/event/al11706Ado.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11706Ado.win32.scd
+- name: voice/us/event/al11707do.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11707do.win32.scd
+- name: voice/us/event/al11709do.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11709do.win32.scd
+- name: voice/us/event/al11710Bdo.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/al11710Bdo.win32.scd
 # GENIO
 - name: voice/us/event/al11416ge.win32.scd 
   method: copy 
@@ -10317,6 +10807,366 @@ assets:
   source: 
   - name: voice/us/event/al20924ia.win32.scd 
 ### CASTELLO DISNEY
+# MINNIE
+- name: voice/us/event/dc10101mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10101mi.win32.scd 
+- name: voice/us/event/dc10106mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10106mi.win32.scd 
+- name: voice/us/event/dc10107mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10107mi.win32.scd 
+- name: voice/us/event/dc10108mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10108mi.win32.scd 
+- name: voice/us/event/dc10402mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10402mi.win32.scd 
+- name: voice/us/event/dc10404mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10404mi.win32.scd 
+- name: voice/us/event/dc10407mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10407mi.win32.scd 
+- name: voice/us/event/dc10408mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10408mi.win32.scd 
+- name: voice/us/event/dc10411mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10411mi.win32.scd 
+- name: voice/us/event/dc10413mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10413mi.win32.scd 
+- name: voice/us/event/dc10417mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10417mi.win32.scd 
+- name: voice/us/event/dc10418mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10418mi.win32.scd 
+- name: voice/us/event/dc10428mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10428mi.win32.scd 
+- name: voice/us/event/dc10501mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10501mi.win32.scd 
+- name: voice/us/event/dc10502mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10502mi.win32.scd 
+- name: voice/us/event/dc10503mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10503mi.win32.scd 
+- name: voice/us/event/dc10601mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10601mi.win32.scd 
+- name: voice/us/event/dc10704mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10704mi.win32.scd 
+- name: voice/us/event/dc10705mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10705mi.win32.scd 
+- name: voice/us/event/dc10706mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10706mi.win32.scd 
+- name: voice/us/event/dc10801mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10801mi.win32.scd 
+- name: voice/us/event/dc10802mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10802mi.win32.scd 
+- name: voice/us/event/dc10803mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10803mi.win32.scd 
+- name: voice/us/event/dc10804mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10804mi.win32.scd 
+- name: voice/us/event/dc10812mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10812mi.win32.scd 
+- name: voice/us/event/dc10815mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10815mi.win32.scd 
+- name: voice/us/event/dc10820mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10820mi.win32.scd 
+- name: voice/us/event/dc10825mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10825mi.win32.scd 
+- name: voice/us/event/dc10826mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10826mi.win32.scd 
+- name: voice/us/event/dc10906mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10906mi.win32.scd 
+- name: voice/us/event/dc11101mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11101mi.win32.scd 
+- name: voice/us/event/dc11105mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11105mi.win32.scd 
+- name: voice/us/event/dc11106mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11106mi.win32.scd 
+- name: voice/us/event/dc11125Cmi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11125Cmi.win32.scd 
+- name: voice/us/event/dc11126mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11126mi.win32.scd 
+- name: voice/us/event/dc11134mi.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11134mi.win32.scd 
+# PAPERINO
+- name: voice/us/event/dc10205do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10205do.win32.scd 
+- name: voice/us/event/dc10401do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10401do.win32.scd 
+- name: voice/us/event/dc10405Ado.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10405Ado.win32.scd 
+- name: voice/us/event/dc10406do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10406do.win32.scd 
+- name: voice/us/event/dc10410Bdo.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10410Bdo.win32.scd 
+- name: voice/us/event/dc10410do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10410do.win32.scd 
+- name: voice/us/event/dc10415do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10415do.win32.scd 
+- name: voice/us/event/dc10420do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10420do.win32.scd 
+- name: voice/us/event/dc10423do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10423do.win32.scd 
+- name: voice/us/event/dc10425do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10425do.win32.scd 
+- name: voice/us/event/dc10805do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10805do.win32.scd 
+- name: voice/us/event/dc10809do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10809do.win32.scd 
+- name: voice/us/event/dc10824do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10824do.win32.scd 
+- name: voice/us/event/dc10901do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10901do.win32.scd 
+- name: voice/us/event/dc10902do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10902do.win32.scd 
+- name: voice/us/event/dc10903do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10903do.win32.scd 
+- name: voice/us/event/dc10912do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10912do.win32.scd 
+- name: voice/us/event/dc10921do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10921do.win32.scd 
+- name: voice/us/event/dc11105Ado.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11105Ado.win32.scd 
+- name: voice/us/event/dc11109do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11109do.win32.scd 
+- name: voice/us/event/dc11110do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11110do.win32.scd 
+- name: voice/us/event/dc11111do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11111do.win32.scd 
+- name: voice/us/event/dc11115do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11115do.win32.scd 
+- name: voice/us/event/dc11117do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11117do.win32.scd 
+- name: voice/us/event/dc11119do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11119do.win32.scd 
+- name: voice/us/event/dc11120Ado.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11120Ado.win32.scd 
+- name: voice/us/event/dc11121do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11121do.win32.scd 
+- name: voice/us/event/dc11123do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11123do.win32.scd 
+- name: voice/us/event/dc11131do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11131do.win32.scd 
+# PIPPO
+- name: voice/us/event/dc10204go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10204go.win32.scd 
+- name: voice/us/event/dc10403go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10403go.win32.scd 
+- name: voice/us/event/dc10416go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10416go.win32.scd 
+- name: voice/us/event/dc10421go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10421go.win32.scd 
+- name: voice/us/event/dc10426go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10426go.win32.scd 
+- name: voice/us/event/dc10821go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10821go.win32.scd 
+- name: voice/us/event/dc10823go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10823go.win32.scd 
+- name: voice/us/event/dc10827go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10827go.win32.scd 
+- name: voice/us/event/dc10913go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10913go.win32.scd 
+- name: voice/us/event/dc11110Ago.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11110Ago.win32.scd 
+- name: voice/us/event/dc11113go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11113go.win32.scd 
+- name: voice/us/event/dc11125Bgo.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11125Bgo.win32.scd 
+- name: voice/us/event/dc11132go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11132go.win32.scd 
+# MALEFICA
+- name: voice/us/event/dc10807ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10807ma.win32.scd 
+- name: voice/us/event/dc10808ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10808ma.win32.scd 
+- name: voice/us/event/dc10810ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10810ma.win32.scd 
+- name: voice/us/event/dc10811ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10811ma.win32.scd 
+- name: voice/us/event/dc10813ma_1.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10813ma_1.win32.scd 
+- name: voice/us/event/dc10813ma_2.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10813ma_2.win32.scd 
+- name: voice/us/event/dc10814ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10814ma.win32.scd 
+- name: voice/us/event/dc10816ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10816ma.win32.scd 
+- name: voice/us/event/dc10817ma_1.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10817ma_1.win32.scd 
+- name: voice/us/event/dc10817ma_2.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10817ma_2.win32.scd 
+- name: voice/us/event/dc10818ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10818ma.win32.scd 
 # PAPERINA
 - name: voice/us/event/dc11116da.win32.scd 
   method: copy 
@@ -10477,6 +11327,151 @@ assets:
   method: copy 
   source: 
   - name: voice/us/event/dc11104de.win32.scd 
+# SORA
+- name: voice/us/event/dc10201sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10201sr.win32.scd 
+- name: voice/us/event/dc10202sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10202sr.win32.scd 
+- name: voice/us/event/dc10203sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10203sr.win32.scd 
+- name: voice/us/event/dc10405sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10405sr.win32.scd 
+- name: voice/us/event/dc10406Asr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10406Asr.win32.scd 
+- name: voice/us/event/dc10409sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10409sr.win32.scd 
+- name: voice/us/event/dc10410Asr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10410Asr.win32.scd 
+- name: voice/us/event/dc10412sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10412sr.win32.scd 
+- name: voice/us/event/dc10414sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10414sr.win32.scd 
+- name: voice/us/event/dc10419sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10419sr.win32.scd 
+- name: voice/us/event/dc10422sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10422sr.win32.scd 
+- name: voice/us/event/dc10424sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10424sr.win32.scd 
+- name: voice/us/event/dc10427sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10427sr.win32.scd 
+- name: voice/us/event/dc10602sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10602sr.win32.scd 
+- name: voice/us/event/dc10701sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10701sr.win32.scd 
+- name: voice/us/event/dc10702sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10702sr.win32.scd 
+- name: voice/us/event/dc10703sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10703sr.win32.scd 
+- name: voice/us/event/dc10707sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10707sr.win32.scd 
+- name: voice/us/event/dc10805Asr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10805Asr.win32.scd 
+- name: voice/us/event/dc10806sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10806sr.win32.scd 
+- name: voice/us/event/dc10819sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10819sr.win32.scd 
+- name: voice/us/event/dc10822sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10822sr.win32.scd 
+- name: voice/us/event/dc10828sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10828sr.win32.scd 
+- name: voice/us/event/dc10909sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10909sr.win32.scd 
+- name: voice/us/event/dc10914sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10914sr.win32.scd 
+- name: voice/us/event/dc10920sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10920sr.win32.scd 
+- name: voice/us/event/dc10924sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10924sr.win32.scd 
+- name: voice/us/event/dc10926Asr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc10926Asr.win32.scd 
+- name: voice/us/event/dc11110Bsr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11110Bsr.win32.scd 
+- name: voice/us/event/dc11112sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11112sr.win32.scd 
+- name: voice/us/event/dc11114sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11114sr.win32.scd 
+- name: voice/us/event/dc11125Asr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11125Asr.win32.scd 
+- name: voice/us/event/dc11127sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11127sr.win32.scd 
+- name: voice/us/event/dc11128sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11128sr.win32.scd 
+- name: voice/us/event/dc11130sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11130sr.win32.scd 
+- name: voice/us/event/dc11133sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/dc11133sr.win32.scd 
 ### WORLD MAP ###
 # CIP
 - name: remastered/libretto/us/wm502.bar/voice/wm/us/wm30702ci
@@ -12322,6 +13317,836 @@ assets:
   source: 
   - name: voice/us/event/nm21703fi.win32.scd 
 ### PORT ROYAL ###
+# WILL
+- name: voice/us/event/ca10502wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca10502wl.win32.scd
+- name: voice/us/event/ca10504wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca10504wl.win32.scd
+- name: voice/us/event/ca10505wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca10505wl.win32.scd
+- name: voice/us/event/ca10701Awl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca10701Awl.win32.scd
+- name: voice/us/event/ca10701wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca10701wl.win32.scd
+- name: voice/us/event/ca10703wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca10703wl.win32.scd
+- name: voice/us/event/ca10705Awl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca10705Awl.win32.scd
+- name: voice/us/event/ca10706wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca10706wl.win32.scd
+- name: voice/us/event/ca10710wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca10710wl.win32.scd
+- name: voice/us/event/ca10713wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca10713wl.win32.scd
+- name: voice/us/event/ca10715wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca10715wl.win32.scd
+- name: voice/us/event/ca10718wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca10718wl.win32.scd
+- name: voice/us/event/ca10720wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca10720wl.win32.scd
+- name: voice/us/event/ca10722wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca10722wl.win32.scd
+- name: voice/us/event/ca11401wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca11401wl.win32.scd
+- name: voice/us/event/ca11403wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca11403wl.win32.scd
+- name: voice/us/event/ca11604wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca11604wl.win32.scd
+- name: voice/us/event/ca11614wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca11614wl.win32.scd
+- name: voice/us/event/ca11701wl_1.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca11701wl_1.win32.scd
+- name: voice/us/event/ca11701wl_2.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca11701wl_2.win32.scd
+- name: voice/us/event/ca11703wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca11703wl.win32.scd
+- name: voice/us/event/ca11705wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca11705wl.win32.scd
+- name: voice/us/event/ca11707wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca11707wl.win32.scd
+- name: voice/us/event/ca11709wl_1.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca11709wl_1.win32.scd
+- name: voice/us/event/ca11709wl_2.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca11709wl_2.win32.scd
+- name: voice/us/event/ca11904wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca11904wl.win32.scd
+- name: voice/us/event/ca11906Awl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca11906Awl.win32.scd
+- name: voice/us/event/ca11906Bwl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca11906Bwl.win32.scd
+- name: voice/us/event/ca12008wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca12008wl.win32.scd
+- name: voice/us/event/ca12009wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca12009wl.win32.scd
+- name: voice/us/event/ca12011wl_1.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca12011wl_1.win32.scd
+- name: voice/us/event/ca12012wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca12012wl.win32.scd
+- name: voice/us/event/ca12013wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca12013wl.win32.scd
+- name: voice/us/event/ca12015wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca12015wl.win32.scd
+- name: voice/us/event/ca12017wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca12017wl.win32.scd
+- name: voice/us/event/ca12021Awl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca12021Awl.win32.scd
+- name: voice/us/event/ca12314wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca12314wl.win32.scd
+- name: voice/us/event/ca12321wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca12321wl.win32.scd
+- name: voice/us/event/ca12407wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca12407wl.win32.scd
+- name: voice/us/event/ca12501wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca12501wl.win32.scd
+- name: voice/us/event/ca12503wl.win32.scd
+  method: copy
+  source:
+  - name: voice/us/event/ca12503wl.win32.scd
+# ELIZABETH
+- name: voice/us/event/ca10501el.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10501el.win32.scd 
+- name: voice/us/event/ca10504Ael.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10504Ael.win32.scd 
+- name: voice/us/event/ca10901el.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10901el.win32.scd 
+- name: voice/us/event/ca10903el.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10903el.win32.scd 
+- name: voice/us/event/ca10905el.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10905el.win32.scd 
+- name: voice/us/event/ca10909el.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10909el.win32.scd 
+- name: voice/us/event/ca10911Ael.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10911Ael.win32.scd 
+- name: voice/us/event/ca11607Ael.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11607Ael.win32.scd 
+- name: voice/us/event/ca11609el.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11609el.win32.scd 
+- name: voice/us/event/ca11702el.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11702el.win32.scd 
+- name: voice/us/event/ca11704el.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11704el.win32.scd 
+- name: voice/us/event/ca11706el.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11706el.win32.scd 
+- name: voice/us/event/ca11708el.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11708el.win32.scd 
+- name: voice/us/event/ca11901el.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11901el.win32.scd 
+- name: voice/us/event/ca11906el.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11906el.win32.scd 
+- name: voice/us/event/ca12508el.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12508el.win32.scd 
+# BARBOSSA
+- name: voice/us/event/ca10202bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10202bs.win32.scd 
+- name: voice/us/event/ca10204bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10204bs.win32.scd 
+- name: voice/us/event/ca10207bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10207bs.win32.scd 
+- name: voice/us/event/ca10211bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10211bs.win32.scd 
+- name: voice/us/event/ca10213bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10213bs.win32.scd 
+- name: voice/us/event/ca10216bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10216bs.win32.scd 
+- name: voice/us/event/ca10902bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10902bs.win32.scd 
+- name: voice/us/event/ca10904bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10904bs.win32.scd 
+- name: voice/us/event/ca10906bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10906bs.win32.scd 
+- name: voice/us/event/ca10907bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10907bs.win32.scd 
+- name: voice/us/event/ca10908bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10908bs.win32.scd 
+- name: voice/us/event/ca10910bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10910bs.win32.scd 
+- name: voice/us/event/ca10911bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10911bs.win32.scd 
+- name: voice/us/event/ca10912bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10912bs.win32.scd 
+- name: voice/us/event/ca10913Abs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10913Abs.win32.scd 
+- name: voice/us/event/ca11301bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11301bs.win32.scd 
+- name: voice/us/event/ca11302bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11302bs.win32.scd 
+- name: voice/us/event/ca11601bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11601bs.win32.scd 
+- name: voice/us/event/ca11607bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11607bs.win32.scd 
+- name: voice/us/event/ca11608bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11608bs.win32.scd 
+- name: voice/us/event/ca11611bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11611bs.win32.scd 
+- name: voice/us/event/ca11615bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11615bs.win32.scd 
+- name: voice/us/event/ca11616bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11616bs.win32.scd 
+- name: voice/us/event/ca11617bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11617bs.win32.scd 
+- name: voice/us/event/ca11801bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11801bs.win32.scd 
+- name: voice/us/event/ca11803bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11803bs.win32.scd 
+- name: voice/us/event/ca11805bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11805bs.win32.scd 
+- name: voice/us/event/ca11807bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11807bs.win32.scd 
+- name: voice/us/event/ca11808bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11808bs.win32.scd 
+- name: voice/us/event/ca11810bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11810bs.win32.scd 
+- name: voice/us/event/ca12003bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12003bs.win32.scd 
+- name: voice/us/event/ca12006bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12006bs.win32.scd 
+- name: voice/us/event/ca12007bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12007bs.win32.scd 
+- name: voice/us/event/ca12010bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12010bs.win32.scd 
+- name: voice/us/event/ca12013Abs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12013Abs.win32.scd 
+- name: voice/us/event/ca12014bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12014bs.win32.scd 
+- name: voice/us/event/ca12016bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12016bs.win32.scd 
+- name: voice/us/event/ca12018bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12018bs.win32.scd 
+- name: voice/us/event/ca12019bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12019bs.win32.scd 
+- name: voice/us/event/ca12301bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12301bs.win32.scd 
+- name: voice/us/event/ca12302bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12302bs.win32.scd 
+- name: voice/us/event/ca12304bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12304bs.win32.scd 
+- name: voice/us/event/ca12306bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12306bs.win32.scd 
+- name: voice/us/event/ca12312bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12312bs.win32.scd 
+- name: voice/us/event/ca12320bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12320bs.win32.scd 
+- name: voice/us/event/ca12322bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12322bs.win32.scd 
+- name: voice/us/event/ca12405bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12405bs.win32.scd 
+- name: voice/us/event/ca12406bs.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12406bs.win32.scd 
+- name: voice/us/event/ca12408bs_1.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12408bs_1.win32.scd 
+# JACK SPARROW
+- name: voice/us/event/ca10704cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10704cj.win32.scd 
+- name: voice/us/event/ca10705cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10705cj.win32.scd 
+- name: voice/us/event/ca10707cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10707cj.win32.scd 
+- name: voice/us/event/ca10709cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10709cj.win32.scd 
+- name: voice/us/event/ca10711cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10711cj.win32.scd 
+- name: voice/us/event/ca10714cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10714cj.win32.scd 
+- name: voice/us/event/ca10716cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10716cj.win32.scd 
+- name: voice/us/event/ca10719cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10719cj.win32.scd 
+- name: voice/us/event/ca10721cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10721cj.win32.scd 
+- name: voice/us/event/ca10723cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10723cj.win32.scd 
+- name: voice/us/event/ca10727cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10727cj.win32.scd 
+- name: voice/us/event/ca10729cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10729cj.win32.scd 
+- name: voice/us/event/ca11603cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11603cj.win32.scd 
+- name: voice/us/event/ca11605cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11605cj.win32.scd 
+- name: voice/us/event/ca11606cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11606cj.win32.scd 
+- name: voice/us/event/ca11607Bcj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11607Bcj.win32.scd 
+- name: voice/us/event/ca11802cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11802cj.win32.scd 
+- name: voice/us/event/ca11804cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11804cj.win32.scd 
+- name: voice/us/event/ca11806cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11806cj.win32.scd 
+- name: voice/us/event/ca12005cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12005cj.win32.scd 
+- name: voice/us/event/ca12202cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12202cj.win32.scd 
+- name: voice/us/event/ca12308cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12308cj.win32.scd 
+- name: voice/us/event/ca12317cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12317cj.win32.scd 
+- name: voice/us/event/ca12318cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12318cj.win32.scd 
+- name: voice/us/event/ca12402cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12402cj.win32.scd 
+- name: voice/us/event/ca12403cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12403cj.win32.scd 
+- name: voice/us/event/ca12404cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12404cj.win32.scd 
+- name: voice/us/event/ca12502cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12502cj.win32.scd 
+- name: voice/us/event/ca12504cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12504cj.win32.scd 
+- name: voice/us/event/ca12507cj.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12507cj.win32.scd 
+- name: voice/us/event/ca12514cj_2.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12514cj_2.win32.scd 
+# PAPERINO
+- name: voice/us/event/ca10101do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10101do.win32.scd 
+- name: voice/us/event/ca10106do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10106do.win32.scd 
+- name: voice/us/event/ca10303do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10303do.win32.scd 
+- name: voice/us/event/ca10506do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10506do.win32.scd 
+- name: voice/us/event/ca10724do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10724do.win32.scd 
+- name: voice/us/event/ca11902do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11902do.win32.scd 
+- name: voice/us/event/ca11906Ddo.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11906Ddo.win32.scd 
+- name: voice/us/event/ca12001do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12001do.win32.scd 
+- name: voice/us/event/ca12307do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12307do.win32.scd 
+- name: voice/us/event/ca12310do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12310do.win32.scd 
+- name: voice/us/event/ca12506do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12506do.win32.scd 
+- name: voice/us/event/ca12513do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12513do.win32.scd 
+- name: voice/us/event/ca12514Bdo.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12514Bdo.win32.scd 
+- name: voice/us/event/ca12517do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12517do.win32.scd 
+# PIPPO
+- name: voice/us/event/ca10103go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10103go.win32.scd 
+- name: voice/us/event/ca10105go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10105go.win32.scd 
+- name: voice/us/event/ca10725go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10725go.win32.scd 
+- name: voice/us/event/ca11906Cgo.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11906Cgo.win32.scd 
+- name: voice/us/event/ca11907go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11907go.win32.scd 
+- name: voice/us/event/ca12311go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12311go.win32.scd 
+- name: voice/us/event/ca12315go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12315go.win32.scd 
+- name: voice/us/event/ca12510go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12510go.win32.scd 
+- name: voice/us/event/ca12511go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12511go.win32.scd 
+- name: voice/us/event/ca12514Ago.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12514Ago.win32.scd 
+- name: voice/us/event/ca12516go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12516go.win32.scd 
+# SORA
+- name: voice/us/event/ca10102sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10102sr.win32.scd 
+- name: voice/us/event/ca10104sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10104sr.win32.scd 
+- name: voice/us/event/ca10107sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10107sr.win32.scd 
+- name: voice/us/event/ca10208sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10208sr.win32.scd 
+- name: voice/us/event/ca10210sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10210sr.win32.scd 
+- name: voice/us/event/ca10215sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10215sr.win32.scd 
+- name: voice/us/event/ca10301sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10301sr.win32.scd 
+- name: voice/us/event/ca10304Asr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10304Asr.win32.scd 
+- name: voice/us/event/ca10308sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10308sr.win32.scd 
+- name: voice/us/event/ca10507sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10507sr.win32.scd 
+- name: voice/us/event/ca10508sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10508sr.win32.scd 
+- name: voice/us/event/ca10702sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10702sr.win32.scd 
+- name: voice/us/event/ca10708sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10708sr.win32.scd 
+- name: voice/us/event/ca10712sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10712sr.win32.scd 
+- name: voice/us/event/ca10717sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10717sr.win32.scd 
+- name: voice/us/event/ca10726sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10726sr.win32.scd 
+- name: voice/us/event/ca10728sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10728sr.win32.scd 
+- name: voice/us/event/ca11402sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11402sr.win32.scd 
+- name: voice/us/event/ca11501sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11501sr.win32.scd 
+- name: voice/us/event/ca11903sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11903sr.win32.scd 
+- name: voice/us/event/ca11905sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11905sr.win32.scd 
+- name: voice/us/event/ca11906Esr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11906Esr.win32.scd 
+- name: voice/us/event/ca11908Asr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11908Asr.win32.scd 
+- name: voice/us/event/ca11908sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11908sr.win32.scd 
+- name: voice/us/event/ca12002sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12002sr.win32.scd 
+- name: voice/us/event/ca12004sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12004sr.win32.scd 
+- name: voice/us/event/ca12021sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12021sr.win32.scd 
+- name: voice/us/event/ca12201sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12201sr.win32.scd 
+- name: voice/us/event/ca12305sr_1.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12305sr_1.win32.scd 
+- name: voice/us/event/ca12309sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12309sr.win32.scd 
+- name: voice/us/event/ca12313sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12313sr.win32.scd 
+- name: voice/us/event/ca12316sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12316sr.win32.scd 
+- name: voice/us/event/ca12319sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12319sr.win32.scd 
+- name: voice/us/event/ca12505sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12505sr.win32.scd 
+- name: voice/us/event/ca12509sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12509sr.win32.scd 
+- name: voice/us/event/ca12512sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12512sr.win32.scd 
+- name: voice/us/event/ca12515sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12515sr.win32.scd
+# PIRATA 1
+- name: voice/us/event/ca10302p1.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10302p1.win32.scd 
+- name: voice/us/event/ca10304p1.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10304p1.win32.scd 
+- name: voice/us/event/ca10306p1.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10306p1.win32.scd 
+- name: voice/us/event/ca11610p1.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11610p1.win32.scd 
+# PIRATA 2
+- name: voice/us/event/ca11612p2.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11612p2.win32.scd 
+# PIRATA 3
+- name: voice/us/event/ca11809p3.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca11809p3.win32.scd 
 # PIRATA 5
 - name: voice/us/event/ca10214p5.win32.scd 
   method: copy 
@@ -12343,7 +14168,60 @@ assets:
 - name: voice/us/event/ca10104Aga.win32.scd 
   method: copy 
   source: 
-  - name: voice/us/event/ca10104Aga.win32.scd 
+  - name: voice/us/event/ca10104Aga.win32.scd
+# PIETRO
+- name: voice/us/event/ca10201pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10201pe.win32.scd 
+- name: voice/us/event/ca10203pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10203pe.win32.scd 
+- name: voice/us/event/ca10205pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10205pe.win32.scd 
+- name: voice/us/event/ca10206Ape.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10206Ape.win32.scd 
+- name: voice/us/event/ca10206pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10206pe.win32.scd 
+- name: voice/us/event/ca10209pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10209pe.win32.scd 
+- name: voice/us/event/ca10212pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10212pe.win32.scd 
+- name: voice/us/event/ca10305pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10305pe.win32.scd 
+- name: voice/us/event/ca10307pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10307pe.win32.scd 
+- name: voice/us/event/ca10309Ape.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca10309Ape.win32.scd 
+- name: voice/us/event/ca12020pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12020pe.win32.scd 
+- name: voice/us/event/ca12323pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12323pe.win32.scd 
+- name: voice/us/event/ca12401pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/ca12401pe.win32.scd 
 ### MARGINE OSCURO ###
 # XEMNAS
 - name: voice/us/event/es00002x1.win32.scd 
@@ -13189,4 +15067,702 @@ assets:
 - name: voice/us/event/lm40707fl.win32.scd 
   method: copy 
   source: 
-  - name: voice/us/event/lm40707fl.win32.scd 
+  - name: voice/us/event/lm40707fl.win32.scd
+### FIUME SENZA TEMPO ###
+# MALEFICA
+- name: voice/us/event/wi12301ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12301ma.win32.scd 
+- name: voice/us/event/wi12302ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12302ma.win32.scd 
+- name: voice/us/event/wi12303ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12303ma.win32.scd 
+- name: voice/us/event/wi12304ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12304ma.win32.scd 
+- name: voice/us/event/wi12501ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12501ma.win32.scd 
+- name: voice/us/event/wi12503ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12503ma.win32.scd 
+- name: voice/us/event/wi12505ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12505ma.win32.scd 
+- name: voice/us/event/wi12507ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12507ma.win32.scd 
+- name: voice/us/event/wi12508ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12508ma.win32.scd 
+- name: voice/us/event/wi12509ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12509ma.win32.scd 
+- name: voice/us/event/wi12601ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12601ma.win32.scd 
+- name: voice/us/event/wi12602ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12602ma.win32.scd 
+- name: voice/us/event/wi12603ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12603ma.win32.scd 
+- name: voice/us/event/wi12605ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12605ma.win32.scd 
+- name: voice/us/event/wi12607ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12607ma.win32.scd 
+- name: voice/us/event/wi12609ma.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12609ma.win32.scd 
+# PAPERINO
+- name: voice/us/event/wi10103do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10103do.win32.scd 
+- name: voice/us/event/wi10105do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10105do.win32.scd 
+- name: voice/us/event/wi10206do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10206do.win32.scd 
+- name: voice/us/event/wi10403do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10403do.win32.scd 
+- name: voice/us/event/wi10405do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10405do.win32.scd 
+- name: voice/us/event/wi10501do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10501do.win32.scd 
+- name: voice/us/event/wi10702do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10702do.win32.scd 
+- name: voice/us/event/wi10706do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10706do.win32.scd 
+- name: voice/us/event/wi10901do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10901do.win32.scd 
+- name: voice/us/event/wi10906do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10906do.win32.scd 
+- name: voice/us/event/wi11102do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11102do.win32.scd 
+- name: voice/us/event/wi11105do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11105do.win32.scd 
+- name: voice/us/event/wi11602do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11602do.win32.scd 
+- name: voice/us/event/wi11606do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11606do.win32.scd 
+- name: voice/us/event/wi11609do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11609do.win32.scd 
+- name: voice/us/event/wi11612do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11612do.win32.scd 
+- name: voice/us/event/wi11616do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11616do.win32.scd 
+- name: voice/us/event/wi11704do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11704do.win32.scd 
+- name: voice/us/event/wi11803do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11803do.win32.scd 
+- name: voice/us/event/wi11904Ado.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11904Ado.win32.scd 
+- name: voice/us/event/wi12004do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12004do.win32.scd 
+- name: voice/us/event/wi12006do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12006do.win32.scd 
+- name: voice/us/event/wi12012do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12012do.win32.scd 
+- name: voice/us/event/wi12204do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12204do.win32.scd 
+- name: voice/us/event/wi12205Ado.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12205Ado.win32.scd 
+- name: voice/us/event/wi12207Ado.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12207Ado.win32.scd 
+- name: voice/us/event/wi12207do.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12207do.win32.scd 
+# PIPPO
+- name: voice/us/event/wi10101Bgo.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10101Bgo.win32.scd 
+- name: voice/us/event/wi10101go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10101go.win32.scd 
+- name: voice/us/event/wi10104go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10104go.win32.scd 
+- name: voice/us/event/wi10306go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10306go.win32.scd 
+- name: voice/us/event/wi10310go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10310go.win32.scd 
+- name: voice/us/event/wi10312go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10312go.win32.scd 
+- name: voice/us/event/wi10401go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10401go.win32.scd 
+- name: voice/us/event/wi10404go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10404go.win32.scd 
+- name: voice/us/event/wi10502go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10502go.win32.scd 
+- name: voice/us/event/wi10602go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10602go.win32.scd 
+- name: voice/us/event/wi10703go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10703go.win32.scd 
+- name: voice/us/event/wi10802go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10802go.win32.scd 
+- name: voice/us/event/wi10903go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10903go.win32.scd 
+- name: voice/us/event/wi10907go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10907go.win32.scd 
+- name: voice/us/event/wi11002go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11002go.win32.scd 
+- name: voice/us/event/wi11103go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11103go.win32.scd 
+- name: voice/us/event/wi11106go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11106go.win32.scd 
+- name: voice/us/event/wi11202go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11202go.win32.scd 
+- name: voice/us/event/wi11603go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11603go.win32.scd 
+- name: voice/us/event/wi11610go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11610go.win32.scd 
+- name: voice/us/event/wi11613go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11613go.win32.scd 
+- name: voice/us/event/wi11805go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11805go.win32.scd 
+- name: voice/us/event/wi11904Bgo.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11904Bgo.win32.scd 
+- name: voice/us/event/wi12010go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12010go.win32.scd 
+- name: voice/us/event/wi12013Bgo.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12013Bgo.win32.scd 
+- name: voice/us/event/wi12202go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12202go.win32.scd 
+- name: voice/us/event/wi12206go.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12206go.win32.scd
+# SORA
+- name: voice/us/event/wi10101Asr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10101Asr.win32.scd 
+- name: voice/us/event/wi10102sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10102sr.win32.scd 
+- name: voice/us/event/wi10106sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10106sr.win32.scd 
+- name: voice/us/event/wi10110sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10110sr.win32.scd 
+- name: voice/us/event/wi10202sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10202sr.win32.scd 
+- name: voice/us/event/wi10205sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10205sr.win32.scd 
+- name: voice/us/event/wi10303sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10303sr.win32.scd 
+- name: voice/us/event/wi10311sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10311sr.win32.scd 
+- name: voice/us/event/wi10314sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10314sr.win32.scd 
+- name: voice/us/event/wi10402sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10402sr.win32.scd 
+- name: voice/us/event/wi10406sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10406sr.win32.scd 
+- name: voice/us/event/wi10503sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10503sr.win32.scd 
+- name: voice/us/event/wi10504sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10504sr.win32.scd 
+- name: voice/us/event/wi10601sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10601sr.win32.scd 
+- name: voice/us/event/wi10701sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10701sr.win32.scd 
+- name: voice/us/event/wi10704sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10704sr.win32.scd 
+- name: voice/us/event/wi10705sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10705sr.win32.scd 
+- name: voice/us/event/wi10801sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10801sr.win32.scd 
+- name: voice/us/event/wi10902sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10902sr.win32.scd 
+- name: voice/us/event/wi10904sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10904sr.win32.scd 
+- name: voice/us/event/wi10908sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10908sr.win32.scd 
+- name: voice/us/event/wi10909sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10909sr.win32.scd 
+- name: voice/us/event/wi10910sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10910sr.win32.scd 
+- name: voice/us/event/wi11001sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11001sr.win32.scd 
+- name: voice/us/event/wi11101sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11101sr.win32.scd 
+- name: voice/us/event/wi11104Asr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11104Asr.win32.scd 
+- name: voice/us/event/wi11104sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11104sr.win32.scd 
+- name: voice/us/event/wi11107sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11107sr.win32.scd 
+- name: voice/us/event/wi11108sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11108sr.win32.scd 
+- name: voice/us/event/wi11109sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11109sr.win32.scd 
+- name: voice/us/event/wi11201sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11201sr.win32.scd 
+- name: voice/us/event/wi11601sr_1.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11601sr_1.win32.scd 
+- name: voice/us/event/wi11604sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11604sr.win32.scd 
+- name: voice/us/event/wi11605sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11605sr.win32.scd 
+- name: voice/us/event/wi11608sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11608sr.win32.scd 
+- name: voice/us/event/wi11611sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11611sr.win32.scd 
+- name: voice/us/event/wi11614sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11614sr.win32.scd 
+- name: voice/us/event/wi11618sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11618sr.win32.scd 
+- name: voice/us/event/wi11705sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11705sr.win32.scd 
+- name: voice/us/event/wi11801sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11801sr.win32.scd 
+- name: voice/us/event/wi11804sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11804sr.win32.scd 
+- name: voice/us/event/wi11903sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11903sr.win32.scd 
+- name: voice/us/event/wi12007sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12007sr.win32.scd 
+- name: voice/us/event/wi12009sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12009sr.win32.scd 
+- name: voice/us/event/wi12013Asr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12013Asr.win32.scd 
+- name: voice/us/event/wi12201sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12201sr.win32.scd 
+- name: voice/us/event/wi12203sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12203sr.win32.scd 
+- name: voice/us/event/wi12205sr.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12205sr.win32.scd 
+# PIETRO
+- name: voice/us/event/wi10107pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10107pe.win32.scd 
+- name: voice/us/event/wi10108pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10108pe.win32.scd 
+- name: voice/us/event/wi10109pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10109pe.win32.scd 
+- name: voice/us/event/wi10201pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10201pe.win32.scd 
+- name: voice/us/event/wi10203pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10203pe.win32.scd 
+- name: voice/us/event/wi10204pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10204pe.win32.scd 
+- name: voice/us/event/wi10301pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10301pe.win32.scd 
+- name: voice/us/event/wi10302Ape.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10302Ape.win32.scd 
+- name: voice/us/event/wi10302pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10302pe.win32.scd 
+- name: voice/us/event/wi10304pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10304pe.win32.scd 
+- name: voice/us/event/wi10305pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10305pe.win32.scd 
+- name: voice/us/event/wi10307pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10307pe.win32.scd 
+- name: voice/us/event/wi10308pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10308pe.win32.scd 
+- name: voice/us/event/wi10309pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10309pe.win32.scd 
+- name: voice/us/event/wi10313pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10313pe.win32.scd 
+- name: voice/us/event/wi10315pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi10315pe.win32.scd 
+- name: voice/us/event/wi11607pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11607pe.win32.scd 
+- name: voice/us/event/wi11615pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11615pe.win32.scd 
+- name: voice/us/event/wi11617pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11617pe.win32.scd 
+- name: voice/us/event/wi11619Ape_1.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11619Ape_1.win32.scd 
+- name: voice/us/event/wi11619Ape_2.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11619Ape_2.win32.scd 
+- name: voice/us/event/wi11701pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11701pe.win32.scd 
+- name: voice/us/event/wi11702pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11702pe.win32.scd 
+- name: voice/us/event/wi11703pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11703pe.win32.scd 
+- name: voice/us/event/wi11802pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11802pe.win32.scd 
+- name: voice/us/event/wi11901pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11901pe.win32.scd 
+- name: voice/us/event/wi11902pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi11902pe.win32.scd 
+- name: voice/us/event/wi12001pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12001pe.win32.scd 
+- name: voice/us/event/wi12002pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12002pe.win32.scd 
+- name: voice/us/event/wi12003pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12003pe.win32.scd 
+- name: voice/us/event/wi12005pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12005pe.win32.scd 
+- name: voice/us/event/wi12008pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12008pe.win32.scd 
+- name: voice/us/event/wi12011pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12011pe.win32.scd 
+- name: voice/us/event/wi12013pe_1.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12013pe_1.win32.scd 
+- name: voice/us/event/wi12013pe_2.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12013pe_2.win32.scd 
+- name: voice/us/event/wi12305pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12305pe.win32.scd 
+- name: voice/us/event/wi12401pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12401pe.win32.scd 
+- name: voice/us/event/wi12402pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12402pe.win32.scd 
+- name: voice/us/event/wi12403pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12403pe.win32.scd 
+- name: voice/us/event/wi12404pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12404pe.win32.scd 
+- name: voice/us/event/wi12405pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12405pe.win32.scd 
+- name: voice/us/event/wi12406pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12406pe.win32.scd 
+- name: voice/us/event/wi12407pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12407pe.win32.scd 
+- name: voice/us/event/wi12408pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12408pe.win32.scd 
+- name: voice/us/event/wi12502pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12502pe.win32.scd 
+- name: voice/us/event/wi12504pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12504pe.win32.scd 
+- name: voice/us/event/wi12506pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12506pe.win32.scd 
+- name: voice/us/event/wi12604pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12604pe.win32.scd 
+- name: voice/us/event/wi12606pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12606pe.win32.scd 
+- name: voice/us/event/wi12608pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12608pe.win32.scd 
+- name: voice/us/event/wi12610pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12610pe.win32.scd 
+- name: voice/us/event/wi12611Ape.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12611Ape.win32.scd 
+- name: voice/us/event/wi12611pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12611pe.win32.scd 
+- name: voice/us/event/wi12612pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12612pe.win32.scd 
+- name: voice/us/event/wi12613pe.win32.scd 
+  method: copy 
+  source: 
+  - name: voice/us/event/wi12613pe.win32.scd 

@@ -20,6 +20,10 @@ La versione 0.2 attualmente disponibile include i seguenti mondi:
 - La Fortezza Oscura (2a visita)
 - Il Bosco dei 100 Acri (1a visita)
 - Il Monte Olimpo (1a visita)
+- Il Castello Disney
+- Il Fiume senza tempo
+- Port Royal (1a visita)
+- Agrabah (1a visita)
 Rilasceremo i nuovi mondi con cadenza regolare fino a che il gioco non sarà completamente adattato in italiano.
 Seguite i nostri profili social per rimanere sempre aggiornati sullo stato dei lavori.
 
