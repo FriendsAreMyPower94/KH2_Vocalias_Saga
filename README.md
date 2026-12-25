@@ -11,7 +11,7 @@ Questo progetto nasce dalla nostra passione per la saga con l'obiettivo di offri
 
 ## 🗝️ Stato del progetto
 Kingdom Hearts II Vocalia's Saga è un progetto in evoluzione, e abbiamo deciso di rilasciare la mod ad episodi, senza aspettare che sia completa al 100%.
-La versione 0.2 attualmente disponibile include i seguenti mondi:
+La versione 0.4 attualmente disponibile include i seguenti mondi:
 - Crepuscopoli (Prologo)
 - La Torre Misteriosa
 - La Fortezza Oscura (1a visita)
@@ -24,6 +24,7 @@ La versione 0.2 attualmente disponibile include i seguenti mondi:
 - Il Fiume senza tempo
 - Port Royal (1a visita)
 - Agrabah (1a visita)
+- La Città di Halloween (1a visita)
 Rilasceremo i nuovi mondi con cadenza regolare fino a che il gioco non sarà completamente adattato in italiano.
 Seguite i nostri profili social per rimanere sempre aggiornati sullo stato dei lavori.
 
